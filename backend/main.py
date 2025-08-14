@@ -6,7 +6,7 @@ models.Base.metadata.create_all(bind=database.engine)
 
 app = FastAPI()
 
-# ✅ Add it here after app creation
+
 @app.get("/")
 def read_root():
     return {"message": "Welcome to my full stack app"}
